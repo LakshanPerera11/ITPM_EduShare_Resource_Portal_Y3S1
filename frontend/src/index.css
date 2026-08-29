@@ -1,0 +1,13 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-[#f5f7fb] text-gray-900 antialiased;
+  }
+
+  ::selection {
+    @apply bg-teal-200 text-teal-950;
+  }
+}
